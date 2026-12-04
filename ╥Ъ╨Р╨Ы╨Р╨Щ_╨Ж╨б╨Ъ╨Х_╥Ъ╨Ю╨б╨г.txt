@@ -1,0 +1,16 @@
+ҚЫСҚАША БАСТАУ
+
+1) MySQL Workbench аш.
+2) CREATE DATABASE library_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+   командасын орында.
+3) IntelliJ IDEA-да LibraryManagementSystem бумасын аш.
+4) src/main/resources/application.properties файлын аш.
+5) spring.datasource.password=YOUR_MYSQL_PASSWORD жолындағы мәнді MySQL пароліңе ауыстыр.
+6) LibraryApplication.java файлын Run жаса.
+7) Браузерден http://localhost:8080 адресін аш.
+
+ЖҰМЫС РЕТІ
+Кітаптар -> Кітап даналары -> Оқырмандар -> Кітап беру/қайтару -> Айыппұлдар.
+
+Ескерту: кітапты беру үшін алдымен кітапты және оның данасын базаға тіркеу керек.
+Толық нұсқаулық README.md файлында.
